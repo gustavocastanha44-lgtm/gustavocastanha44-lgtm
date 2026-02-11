@@ -44,6 +44,6 @@ Me chamo Gustavo Castanha dos Santos, tenho 21. Atualmente, estou cursando Engen
     title="Power BI"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+    src="https://img.icons8.com/color/48/power-bi.png"
 />
 <br/>
