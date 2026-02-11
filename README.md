@@ -6,7 +6,7 @@ Me chamo Gustavo Castanha dos Santos, tenho 21. Atualmente, estou cursando Engen
 
 ### 🤖 Linguagens e Tecnologias
 
-<p align="center">
+<p align="left">
 
 <p align="center">
 <img alt="HTML" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
