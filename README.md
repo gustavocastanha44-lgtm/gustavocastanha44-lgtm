@@ -1,6 +1,6 @@
 # Gustavo Castanha
 
-**`Analise de Dados`**
+**`Análise de Dados`**
 
 Me chamo Gustavo Castanha dos Santos, tenho 21. Atualmente, estou cursando Engenharia de Software.
 
@@ -40,15 +40,3 @@ Me chamo Gustavo Castanha dos Santos, tenho 21. Atualmente, estou cursando Engen
 />
 
 <br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
