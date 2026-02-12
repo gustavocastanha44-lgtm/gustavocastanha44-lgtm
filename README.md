@@ -24,11 +24,5 @@ Utilizo Python, Excel avançado e Power BI, criando dashboards e automatizaçõe
 
 </p>
 
-## 📈 Estatísticas GitHub
-<p align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=gustavocastanha44-lgtm&show_icons=true&theme=tokyonight"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavocastanha44-lgtm&layout=compact&theme=tokyonight"/>
-</p>
-
 ## 📬 Contato
 - 📧 Email: gustavocastanha44@gmail.com
